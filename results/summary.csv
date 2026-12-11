@@ -1,0 +1,10 @@
+device,method,swaps,two_qubit,depth,median_ms
+line,baseline,4989,16042,12304,1.4128
+line,lookahead,3365,11170,6592,4.3264
+line,sabre,3143,10504,4863,0.506
+grid,baseline,1793,6454,5088,0.875
+grid,lookahead,1065,4270,2868,2.25
+grid,sabre,1099,4372,2535,0.4995
+heavy_hex,baseline,2649,9022,6629,1.0217
+heavy_hex,lookahead,1721,6238,3578,2.4607
+heavy_hex,sabre,1628,5959,3190,0.4916

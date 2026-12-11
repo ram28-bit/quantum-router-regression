@@ -1,0 +1,16 @@
+{
+  "qiskit": "2.6.3",
+  "python": "3.11.9",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "exact_checks": 180,
+  "seeds": [
+    11,
+    23,
+    37,
+    51,
+    73
+  ],
+  "repeats": 5,
+  "sabre_seed": 42,
+  "trials": 1
+}
